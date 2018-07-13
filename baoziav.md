@@ -1,10 +1,10 @@
 ### BAOZIAV在线视频最新地址
  
 
+7月13日更新最新可用地址
 
 
-
-①  [baoziav.com](http://www.baoziav.com)【包子拼音+AV+.com】
+①  [kk525.com](http://www.kk525.com)
 
 
 请收藏这个页面。如果发现打不开或者被跳转的情况，请及时联系 baoziavcom@gmail.com
